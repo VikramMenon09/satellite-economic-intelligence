@@ -1,0 +1,223 @@
+{
+ "country": {
+  "iso3": "NPL",
+  "name": "Nepal",
+  "hrea_name": "Nepal",
+  "bbox": [
+   80.0,
+   26.3,
+   88.2,
+   30.4
+  ]
+ },
+ "lights": [
+  {
+   "year": 2012,
+   "mean_light": 1.0379,
+   "excess_light": 251.72,
+   "lit_area_km2": 779.2,
+   "valid_pixels": 1016294,
+   "background": 0.9695,
+   "item_id": "HREA_Nepal_2012_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2013,
+   "mean_light": 1.0391,
+   "excess_light": 256.38,
+   "lit_area_km2": 797.3,
+   "valid_pixels": 1077372,
+   "background": 0.9658,
+   "item_id": "HREA_Nepal_2013_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2014,
+   "mean_light": 1.0441,
+   "excess_light": 276.31,
+   "lit_area_km2": 853.1,
+   "valid_pixels": 904966,
+   "background": 0.9703,
+   "item_id": "HREA_Nepal_2014_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2015,
+   "mean_light": 1.0456,
+   "excess_light": 282.6,
+   "lit_area_km2": 879.0,
+   "valid_pixels": 963215,
+   "background": 0.9694,
+   "item_id": "HREA_Nepal_2015_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2016,
+   "mean_light": 1.0482,
+   "excess_light": 292.66,
+   "lit_area_km2": 897.7,
+   "valid_pixels": 924008,
+   "background": 0.9708,
+   "item_id": "HREA_Nepal_2016_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2017,
+   "mean_light": 1.0502,
+   "excess_light": 300.92,
+   "lit_area_km2": 929.4,
+   "valid_pixels": 1099758,
+   "background": 0.9694,
+   "item_id": "HREA_Nepal_2017_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2018,
+   "mean_light": 1.0529,
+   "excess_light": 311.7,
+   "lit_area_km2": 968.0,
+   "valid_pixels": 909653,
+   "background": 0.971,
+   "item_id": "HREA_Nepal_2018_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2019,
+   "mean_light": 1.064,
+   "excess_light": 355.91,
+   "lit_area_km2": 1103.3,
+   "valid_pixels": 1002192,
+   "background": 0.9696,
+   "item_id": "HREA_Nepal_2019_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  }
+ ],
+ "indicators": {
+  "NY.GDP.MKTP.KD": [
+   {
+    "year": 2012,
+    "value": 225274294714
+   },
+   {
+    "year": 2013,
+    "value": 227355002447
+   },
+   {
+    "year": 2014,
+    "value": 232673510600
+   },
+   {
+    "year": 2015,
+    "value": 237568331360
+   },
+   {
+    "year": 2016,
+    "value": 240772653886
+   },
+   {
+    "year": 2017,
+    "value": 245587702840
+   },
+   {
+    "year": 2018,
+    "value": 255634237350
+   },
+   {
+    "year": 2019,
+    "value": 258983266431
+   }
+  ],
+  "SP.POP.TOTL": [
+   {
+    "year": 2012,
+    "value": 20000000
+   },
+   {
+    "year": 2013,
+    "value": 20506302
+   },
+   {
+    "year": 2014,
+    "value": 21025422
+   },
+   {
+    "year": 2015,
+    "value": 21557683
+   },
+   {
+    "year": 2016,
+    "value": 22103418
+   },
+   {
+    "year": 2017,
+    "value": 22662969
+   },
+   {
+    "year": 2018,
+    "value": 23236685
+   },
+   {
+    "year": 2019,
+    "value": 23824924
+   }
+  ],
+  "EG.ELC.ACCS.ZS": [
+   {
+    "year": 2012,
+    "value": 30.5
+   },
+   {
+    "year": 2013,
+    "value": 32.8
+   },
+   {
+    "year": 2014,
+    "value": 36.2
+   },
+   {
+    "year": 2015,
+    "value": 40.5
+   },
+   {
+    "year": 2016,
+    "value": 44.7
+   },
+   {
+    "year": 2017,
+    "value": 47.0
+   },
+   {
+    "year": 2018,
+    "value": 50.5
+   }
+  ]
+ },
+ "label": "cached",
+ "source": "HREA via Microsoft Planetary Computer (CC-BY-4.0); World Bank WDI",
+ "underlying_label": "historical",
+ "retrieved_at": "2026-12-07T12:00:00Z"
+}

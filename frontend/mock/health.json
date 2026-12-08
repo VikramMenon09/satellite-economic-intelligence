@@ -1,0 +1,25 @@
+{
+ "status": "ok",
+ "db_ok": true,
+ "sources": {
+  "planetary_computer": {
+   "ok": true,
+   "checked_at": "2026-12-07T12:00:00Z",
+   "detail": "synthetic fixture",
+   "label": "live"
+  },
+  "world_bank": {
+   "ok": true,
+   "checked_at": "2026-12-07T12:00:00Z",
+   "detail": "synthetic fixture",
+   "label": "live"
+  }
+ },
+ "counts": {
+  "countries": 12,
+  "light_rows": 96,
+  "indicator_rows": 288
+ },
+ "label": "synthetic",
+ "config_problems": []
+}

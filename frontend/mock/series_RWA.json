@@ -1,0 +1,223 @@
+{
+ "country": {
+  "iso3": "RWA",
+  "name": "Rwanda",
+  "hrea_name": "Rwanda",
+  "bbox": [
+   28.8,
+   -2.9,
+   30.9,
+   -1.0
+  ]
+ },
+ "lights": [
+  {
+   "year": 2012,
+   "mean_light": 0.9783,
+   "excess_light": 13.37,
+   "lit_area_km2": 41.1,
+   "valid_pixels": 933408,
+   "background": 0.9699,
+   "item_id": "HREA_Rwanda_2012_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2013,
+   "mean_light": 0.9785,
+   "excess_light": 13.97,
+   "lit_area_km2": 38.9,
+   "valid_pixels": 944608,
+   "background": 0.9702,
+   "item_id": "HREA_Rwanda_2013_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2014,
+   "mean_light": 0.9786,
+   "excess_light": 14.26,
+   "lit_area_km2": 47.6,
+   "valid_pixels": 945347,
+   "background": 0.965,
+   "item_id": "HREA_Rwanda_2014_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2015,
+   "mean_light": 0.979,
+   "excess_light": 16.07,
+   "lit_area_km2": 50.0,
+   "valid_pixels": 955883,
+   "background": 0.9678,
+   "item_id": "HREA_Rwanda_2015_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2016,
+   "mean_light": 0.9792,
+   "excess_light": 16.95,
+   "lit_area_km2": 66.3,
+   "valid_pixels": 1091000,
+   "background": 0.9657,
+   "item_id": "HREA_Rwanda_2016_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2017,
+   "mean_light": 0.9796,
+   "excess_light": 18.37,
+   "lit_area_km2": 60.2,
+   "valid_pixels": 940874,
+   "background": 0.9649,
+   "item_id": "HREA_Rwanda_2017_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2018,
+   "mean_light": 0.9798,
+   "excess_light": 19.07,
+   "lit_area_km2": 54.0,
+   "valid_pixels": 916955,
+   "background": 0.9651,
+   "item_id": "HREA_Rwanda_2018_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2019,
+   "mean_light": 0.9803,
+   "excess_light": 21.24,
+   "lit_area_km2": 57.7,
+   "valid_pixels": 995606,
+   "background": 0.9695,
+   "item_id": "HREA_Rwanda_2019_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  }
+ ],
+ "indicators": {
+  "NY.GDP.MKTP.KD": [
+   {
+    "year": 2012,
+    "value": 11349067943
+   },
+   {
+    "year": 2013,
+    "value": 12287595034
+   },
+   {
+    "year": 2014,
+    "value": 13930481784
+   },
+   {
+    "year": 2015,
+    "value": 15906155231
+   },
+   {
+    "year": 2016,
+    "value": 17369154988
+   },
+   {
+    "year": 2017,
+    "value": 19148675796
+   },
+   {
+    "year": 2018,
+    "value": 21404938957
+   },
+   {
+    "year": 2019,
+    "value": 24512372345
+   }
+  ],
+  "SP.POP.TOTL": [
+   {
+    "year": 2012,
+    "value": 20000000
+   },
+   {
+    "year": 2013,
+    "value": 20506302
+   },
+   {
+    "year": 2014,
+    "value": 21025422
+   },
+   {
+    "year": 2015,
+    "value": 21557683
+   },
+   {
+    "year": 2016,
+    "value": 22103418
+   },
+   {
+    "year": 2017,
+    "value": 22662969
+   },
+   {
+    "year": 2018,
+    "value": 23236685
+   },
+   {
+    "year": 2019,
+    "value": 23824924
+   }
+  ],
+  "EG.ELC.ACCS.ZS": [
+   {
+    "year": 2012,
+    "value": 28.8
+   },
+   {
+    "year": 2013,
+    "value": 34.6
+   },
+   {
+    "year": 2014,
+    "value": 36.9
+   },
+   {
+    "year": 2015,
+    "value": 41.5
+   },
+   {
+    "year": 2016,
+    "value": 44.5
+   },
+   {
+    "year": 2017,
+    "value": 48.1
+   },
+   {
+    "year": 2018,
+    "value": 49.1
+   }
+  ]
+ },
+ "label": "cached",
+ "source": "HREA via Microsoft Planetary Computer (CC-BY-4.0); World Bank WDI",
+ "underlying_label": "historical",
+ "retrieved_at": "2026-12-07T12:00:00Z"
+}

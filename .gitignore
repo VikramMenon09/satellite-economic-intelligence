@@ -1,0 +1,10 @@
+.env
+.venv
+.venv/
+*.nosync
+*.nosync/
+__pycache__/
+data
+data/*.sqlite*
+logs/
+.DS_Store

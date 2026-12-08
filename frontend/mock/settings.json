@@ -1,0 +1,6 @@
+{
+ "lit_threshold": 0.05,
+ "default_indicator": "NY.GDP.MKTP.KD",
+ "default_metric": "excess_light",
+ "holdout_seed": 42
+}

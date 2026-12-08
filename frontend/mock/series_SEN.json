@@ -1,0 +1,223 @@
+{
+ "country": {
+  "iso3": "SEN",
+  "name": "Senegal",
+  "hrea_name": "Senegal",
+  "bbox": [
+   -17.6,
+   12.3,
+   -11.4,
+   16.7
+  ]
+ },
+ "lights": [
+  {
+   "year": 2012,
+   "mean_light": 0.9883,
+   "excess_light": 53.39,
+   "lit_area_km2": 165.8,
+   "valid_pixels": 1000017,
+   "background": 0.9663,
+   "item_id": "HREA_Senegal_2012_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2013,
+   "mean_light": 0.9889,
+   "excess_light": 55.48,
+   "lit_area_km2": 172.4,
+   "valid_pixels": 903069,
+   "background": 0.9677,
+   "item_id": "HREA_Senegal_2013_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2014,
+   "mean_light": 0.9894,
+   "excess_light": 57.69,
+   "lit_area_km2": 181.0,
+   "valid_pixels": 1063784,
+   "background": 0.9676,
+   "item_id": "HREA_Senegal_2014_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2015,
+   "mean_light": 0.9896,
+   "excess_light": 58.48,
+   "lit_area_km2": 177.0,
+   "valid_pixels": 1001337,
+   "background": 0.9658,
+   "item_id": "HREA_Senegal_2015_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2016,
+   "mean_light": 0.9906,
+   "excess_light": 62.24,
+   "lit_area_km2": 191.0,
+   "valid_pixels": 980939,
+   "background": 0.9653,
+   "item_id": "HREA_Senegal_2016_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2017,
+   "mean_light": 0.9904,
+   "excess_light": 61.66,
+   "lit_area_km2": 192.5,
+   "valid_pixels": 1048177,
+   "background": 0.968,
+   "item_id": "HREA_Senegal_2017_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2018,
+   "mean_light": 0.9912,
+   "excess_light": 64.9,
+   "lit_area_km2": 206.3,
+   "valid_pixels": 956386,
+   "background": 0.9658,
+   "item_id": "HREA_Senegal_2018_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2019,
+   "mean_light": 0.991,
+   "excess_light": 63.87,
+   "lit_area_km2": 198.7,
+   "valid_pixels": 989164,
+   "background": 0.9676,
+   "item_id": "HREA_Senegal_2019_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  }
+ ],
+ "indicators": {
+  "NY.GDP.MKTP.KD": [
+   {
+    "year": 2012,
+    "value": 23121352090
+   },
+   {
+    "year": 2013,
+    "value": 23160344568
+   },
+   {
+    "year": 2014,
+    "value": 23634135335
+   },
+   {
+    "year": 2015,
+    "value": 23697297641
+   },
+   {
+    "year": 2016,
+    "value": 24730377776
+   },
+   {
+    "year": 2017,
+    "value": 25386894784
+   },
+   {
+    "year": 2018,
+    "value": 25712670475
+   },
+   {
+    "year": 2019,
+    "value": 26852272902
+   }
+  ],
+  "SP.POP.TOTL": [
+   {
+    "year": 2012,
+    "value": 20000000
+   },
+   {
+    "year": 2013,
+    "value": 20506302
+   },
+   {
+    "year": 2014,
+    "value": 21025422
+   },
+   {
+    "year": 2015,
+    "value": 21557683
+   },
+   {
+    "year": 2016,
+    "value": 22103418
+   },
+   {
+    "year": 2017,
+    "value": 22662969
+   },
+   {
+    "year": 2018,
+    "value": 23236685
+   },
+   {
+    "year": 2019,
+    "value": 23824924
+   }
+  ],
+  "EG.ELC.ACCS.ZS": [
+   {
+    "year": 2012,
+    "value": 30.8
+   },
+   {
+    "year": 2013,
+    "value": 33.9
+   },
+   {
+    "year": 2014,
+    "value": 37.5
+   },
+   {
+    "year": 2015,
+    "value": 39.5
+   },
+   {
+    "year": 2016,
+    "value": 44.3
+   },
+   {
+    "year": 2017,
+    "value": 49.2
+   },
+   {
+    "year": 2018,
+    "value": 51.8
+   }
+  ]
+ },
+ "label": "cached",
+ "source": "HREA via Microsoft Planetary Computer (CC-BY-4.0); World Bank WDI",
+ "underlying_label": "historical",
+ "retrieved_at": "2026-12-07T12:00:00Z"
+}

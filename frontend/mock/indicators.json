@@ -1,0 +1,47 @@
+[
+ {
+  "id": "NY.GDP.MKTP.KD",
+  "name": "GDP (constant 2015 US$)",
+  "unit": "US$",
+  "non_null": 96,
+  "label": "cached",
+  "source": "World Bank World Development Indicators API",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "id": "NY.GDP.MKTP.PP.KD",
+  "name": "GDP, PPP (constant 2021 intl $)",
+  "unit": "intl $",
+  "non_null": 96,
+  "label": "cached",
+  "source": "World Bank World Development Indicators API",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "id": "SP.POP.TOTL",
+  "name": "Population, total",
+  "unit": "people",
+  "non_null": 96,
+  "label": "cached",
+  "source": "World Bank World Development Indicators API",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "id": "EG.ELC.ACCS.ZS",
+  "name": "Access to electricity (% of population)",
+  "unit": "%",
+  "non_null": 96,
+  "label": "cached",
+  "source": "World Bank World Development Indicators API",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "id": "EG.USE.ELEC.KH.PC",
+  "name": "Electric power consumption (kWh per capita)",
+  "unit": "kWh",
+  "non_null": 31,
+  "label": "cached",
+  "source": "World Bank World Development Indicators API",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ }
+]

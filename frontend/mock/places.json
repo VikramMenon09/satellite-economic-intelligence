@@ -1,0 +1,77 @@
+[
+ {
+  "name": "Nairobi, Kenya",
+  "lat": -1.286,
+  "lon": 36.817,
+  "bbox": [
+   36.66,
+   -1.45,
+   37.1,
+   -1.16
+  ],
+  "iso3_guess": "KEN",
+  "label": "cached",
+  "source": "OpenStreetMap Nominatim",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "name": "Kampala, Uganda",
+  "lat": 0.3476,
+  "lon": 32.5825,
+  "bbox": [
+   32.47,
+   0.2,
+   32.7,
+   0.43
+  ],
+  "iso3_guess": "UGA",
+  "label": "cached",
+  "source": "OpenStreetMap Nominatim",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "name": "Dar es Salaam, Tanzania",
+  "lat": -6.79,
+  "lon": 39.21,
+  "bbox": [
+   39.0,
+   -7.1,
+   39.6,
+   -6.6
+  ],
+  "iso3_guess": "TZA",
+  "label": "cached",
+  "source": "OpenStreetMap Nominatim",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "name": "Dhaka, Bangladesh",
+  "lat": 23.81,
+  "lon": 90.41,
+  "bbox": [
+   90.2,
+   23.6,
+   90.6,
+   23.95
+  ],
+  "iso3_guess": "BGD",
+  "label": "cached",
+  "source": "OpenStreetMap Nominatim",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "name": "Lagos, Nigeria",
+  "lat": 6.52,
+  "lon": 3.38,
+  "bbox": [
+   3.1,
+   6.35,
+   3.7,
+   6.7
+  ],
+  "iso3_guess": "NGA",
+  "label": "cached",
+  "source": "OpenStreetMap Nominatim",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ }
+]

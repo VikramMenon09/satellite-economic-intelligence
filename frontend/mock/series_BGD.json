@@ -1,0 +1,223 @@
+{
+ "country": {
+  "iso3": "BGD",
+  "name": "Bangladesh",
+  "hrea_name": "Bangladesh",
+  "bbox": [
+   88.0,
+   20.6,
+   92.7,
+   26.6
+  ]
+ },
+ "lights": [
+  {
+   "year": 2012,
+   "mean_light": 1.0386,
+   "excess_light": 254.31,
+   "lit_area_km2": 788.0,
+   "valid_pixels": 1059539,
+   "background": 0.968,
+   "item_id": "HREA_Bangladesh_2012_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2013,
+   "mean_light": 1.0384,
+   "excess_light": 253.7,
+   "lit_area_km2": 784.9,
+   "valid_pixels": 913210,
+   "background": 0.9679,
+   "item_id": "HREA_Bangladesh_2013_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2014,
+   "mean_light": 1.0454,
+   "excess_light": 281.78,
+   "lit_area_km2": 873.1,
+   "valid_pixels": 1047965,
+   "background": 0.9667,
+   "item_id": "HREA_Bangladesh_2014_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2015,
+   "mean_light": 1.0465,
+   "excess_light": 286.15,
+   "lit_area_km2": 890.9,
+   "valid_pixels": 1036739,
+   "background": 0.9683,
+   "item_id": "HREA_Bangladesh_2015_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2016,
+   "mean_light": 1.0515,
+   "excess_light": 306.08,
+   "lit_area_km2": 951.1,
+   "valid_pixels": 1048643,
+   "background": 0.9692,
+   "item_id": "HREA_Bangladesh_2016_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2017,
+   "mean_light": 1.0572,
+   "excess_light": 328.73,
+   "lit_area_km2": 1019.2,
+   "valid_pixels": 953754,
+   "background": 0.9666,
+   "item_id": "HREA_Bangladesh_2017_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2018,
+   "mean_light": 1.0587,
+   "excess_light": 334.9,
+   "lit_area_km2": 1032.6,
+   "valid_pixels": 993267,
+   "background": 0.9678,
+   "item_id": "HREA_Bangladesh_2018_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2019,
+   "mean_light": 1.0675,
+   "excess_light": 369.97,
+   "lit_area_km2": 1160.0,
+   "valid_pixels": 1087250,
+   "background": 0.9702,
+   "item_id": "HREA_Bangladesh_2019_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  }
+ ],
+ "indicators": {
+  "NY.GDP.MKTP.KD": [
+   {
+    "year": 2012,
+    "value": 167663674959
+   },
+   {
+    "year": 2013,
+    "value": 177725818106
+   },
+   {
+    "year": 2014,
+    "value": 193470741581
+   },
+   {
+    "year": 2015,
+    "value": 201454917755
+   },
+   {
+    "year": 2016,
+    "value": 217184841003
+   },
+   {
+    "year": 2017,
+    "value": 229820382199
+   },
+   {
+    "year": 2018,
+    "value": 252689561581
+   },
+   {
+    "year": 2019,
+    "value": 266016949247
+   }
+  ],
+  "SP.POP.TOTL": [
+   {
+    "year": 2012,
+    "value": 20000000
+   },
+   {
+    "year": 2013,
+    "value": 20506302
+   },
+   {
+    "year": 2014,
+    "value": 21025422
+   },
+   {
+    "year": 2015,
+    "value": 21557683
+   },
+   {
+    "year": 2016,
+    "value": 22103418
+   },
+   {
+    "year": 2017,
+    "value": 22662969
+   },
+   {
+    "year": 2018,
+    "value": 23236685
+   },
+   {
+    "year": 2019,
+    "value": 23824924
+   }
+  ],
+  "EG.ELC.ACCS.ZS": [
+   {
+    "year": 2012,
+    "value": 28.8
+   },
+   {
+    "year": 2013,
+    "value": 34.2
+   },
+   {
+    "year": 2014,
+    "value": 36.8
+   },
+   {
+    "year": 2015,
+    "value": 40.2
+   },
+   {
+    "year": 2016,
+    "value": 45.2
+   },
+   {
+    "year": 2017,
+    "value": 47.1
+   },
+   {
+    "year": 2018,
+    "value": 52.4
+   }
+  ]
+ },
+ "label": "cached",
+ "source": "HREA via Microsoft Planetary Computer (CC-BY-4.0); World Bank WDI",
+ "underlying_label": "historical",
+ "retrieved_at": "2026-12-07T12:00:00Z"
+}

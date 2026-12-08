@@ -1,0 +1,6 @@
+Vendored once with curl; nothing is loaded from a CDN at runtime.
+Leaflet 1.9.4 (leaflet.js, leaflet.css, images/*)  https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/   BSD-2-Clause
+uPlot 1.6.31 (uPlot.iife.min.js, uPlot.min.css)    https://cdn.jsdelivr.net/npm/uplot@1.6.31/dist/        MIT
+Fonts live in css/fonts/ (self-hosted, woff2, SIL OFL 1.1):
+  Source Serif 4 (variable, latin + latin-ext)
+  Source Sans 3 (variable, latin + latin-ext)

@@ -1,0 +1,223 @@
+{
+ "country": {
+  "iso3": "UGA",
+  "name": "Uganda",
+  "hrea_name": "Uganda",
+  "bbox": [
+   29.6,
+   -1.5,
+   35.0,
+   4.2
+  ]
+ },
+ "lights": [
+  {
+   "year": 2012,
+   "mean_light": 1.0168,
+   "excess_light": 167.06,
+   "lit_area_km2": 512.9,
+   "valid_pixels": 1038098,
+   "background": 0.9652,
+   "item_id": "HREA_Uganda_2012_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2013,
+   "mean_light": 1.0202,
+   "excess_light": 180.82,
+   "lit_area_km2": 567.6,
+   "valid_pixels": 1074902,
+   "background": 0.9659,
+   "item_id": "HREA_Uganda_2013_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2014,
+   "mean_light": 1.021,
+   "excess_light": 184.07,
+   "lit_area_km2": 572.0,
+   "valid_pixels": 1026857,
+   "background": 0.9687,
+   "item_id": "HREA_Uganda_2014_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2015,
+   "mean_light": 1.0233,
+   "excess_light": 193.27,
+   "lit_area_km2": 598.3,
+   "valid_pixels": 900046,
+   "background": 0.9686,
+   "item_id": "HREA_Uganda_2015_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2016,
+   "mean_light": 1.0232,
+   "excess_light": 192.98,
+   "lit_area_km2": 599.1,
+   "valid_pixels": 1074866,
+   "background": 0.9671,
+   "item_id": "HREA_Uganda_2016_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2017,
+   "mean_light": 1.0258,
+   "excess_light": 203.36,
+   "lit_area_km2": 628.7,
+   "valid_pixels": 1069787,
+   "background": 0.9688,
+   "item_id": "HREA_Uganda_2017_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2018,
+   "mean_light": 1.0248,
+   "excess_light": 199.3,
+   "lit_area_km2": 618.0,
+   "valid_pixels": 920437,
+   "background": 0.9671,
+   "item_id": "HREA_Uganda_2018_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2019,
+   "mean_light": 1.0257,
+   "excess_light": 202.75,
+   "lit_area_km2": 640.7,
+   "valid_pixels": 1005651,
+   "background": 0.9687,
+   "item_id": "HREA_Uganda_2019_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  }
+ ],
+ "indicators": {
+  "NY.GDP.MKTP.KD": [
+   {
+    "year": 2012,
+    "value": 91708607289
+   },
+   {
+    "year": 2013,
+    "value": 93680522036
+   },
+   {
+    "year": 2014,
+    "value": 95137715092
+   },
+   {
+    "year": 2015,
+    "value": 96888432791
+   },
+   {
+    "year": 2016,
+    "value": 97916452497
+   },
+   {
+    "year": 2017,
+    "value": 101088859538
+   },
+   {
+    "year": 2018,
+    "value": 102342983342
+   },
+   {
+    "year": 2019,
+    "value": 104200770450
+   }
+  ],
+  "SP.POP.TOTL": [
+   {
+    "year": 2012,
+    "value": 20000000
+   },
+   {
+    "year": 2013,
+    "value": 20506302
+   },
+   {
+    "year": 2014,
+    "value": 21025422
+   },
+   {
+    "year": 2015,
+    "value": 21557683
+   },
+   {
+    "year": 2016,
+    "value": 22103418
+   },
+   {
+    "year": 2017,
+    "value": 22662969
+   },
+   {
+    "year": 2018,
+    "value": 23236685
+   },
+   {
+    "year": 2019,
+    "value": 23824924
+   }
+  ],
+  "EG.ELC.ACCS.ZS": [
+   {
+    "year": 2012,
+    "value": 29.9
+   },
+   {
+    "year": 2013,
+    "value": 32.5
+   },
+   {
+    "year": 2014,
+    "value": 37.2
+   },
+   {
+    "year": 2015,
+    "value": 40.9
+   },
+   {
+    "year": 2016,
+    "value": 44.0
+   },
+   {
+    "year": 2017,
+    "value": 47.5
+   },
+   {
+    "year": 2018,
+    "value": 51.3
+   }
+  ]
+ },
+ "label": "cached",
+ "source": "HREA via Microsoft Planetary Computer (CC-BY-4.0); World Bank WDI",
+ "underlying_label": "historical",
+ "retrieved_at": "2026-12-07T12:00:00Z"
+}

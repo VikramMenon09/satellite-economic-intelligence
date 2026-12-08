@@ -1,0 +1,223 @@
+{
+ "country": {
+  "iso3": "VNM",
+  "name": "Vietnam",
+  "hrea_name": "Vietnam",
+  "bbox": [
+   102.1,
+   8.4,
+   109.5,
+   23.4
+  ]
+ },
+ "lights": [
+  {
+   "year": 2012,
+   "mean_light": 1.0487,
+   "excess_light": 294.91,
+   "lit_area_km2": 920.1,
+   "valid_pixels": 1043914,
+   "background": 0.9671,
+   "item_id": "HREA_Vietnam_2012_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2013,
+   "mean_light": 1.0477,
+   "excess_light": 290.77,
+   "lit_area_km2": 903.9,
+   "valid_pixels": 1028898,
+   "background": 0.9679,
+   "item_id": "HREA_Vietnam_2013_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2014,
+   "mean_light": 1.0555,
+   "excess_light": 321.81,
+   "lit_area_km2": 993.1,
+   "valid_pixels": 959554,
+   "background": 0.9683,
+   "item_id": "HREA_Vietnam_2014_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2015,
+   "mean_light": 1.0608,
+   "excess_light": 343.34,
+   "lit_area_km2": 1071.6,
+   "valid_pixels": 960167,
+   "background": 0.9661,
+   "item_id": "HREA_Vietnam_2015_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2016,
+   "mean_light": 1.0679,
+   "excess_light": 371.51,
+   "lit_area_km2": 1154.5,
+   "valid_pixels": 999415,
+   "background": 0.9722,
+   "item_id": "HREA_Vietnam_2016_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2017,
+   "mean_light": 1.0754,
+   "excess_light": 401.62,
+   "lit_area_km2": 1244.9,
+   "valid_pixels": 927919,
+   "background": 0.9683,
+   "item_id": "HREA_Vietnam_2017_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2018,
+   "mean_light": 1.0794,
+   "excess_light": 417.5,
+   "lit_area_km2": 1294.5,
+   "valid_pixels": 1013923,
+   "background": 0.9695,
+   "item_id": "HREA_Vietnam_2018_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2019,
+   "mean_light": 1.0818,
+   "excess_light": 427.28,
+   "lit_area_km2": 1327.3,
+   "valid_pixels": 1004833,
+   "background": 0.9667,
+   "item_id": "HREA_Vietnam_2019_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  }
+ ],
+ "indicators": {
+  "NY.GDP.MKTP.KD": [
+   {
+    "year": 2012,
+    "value": 245704200392
+   },
+   {
+    "year": 2013,
+    "value": 263697776452
+   },
+   {
+    "year": 2014,
+    "value": 285110932188
+   },
+   {
+    "year": 2015,
+    "value": 309289722347
+   },
+   {
+    "year": 2016,
+    "value": 338636617951
+   },
+   {
+    "year": 2017,
+    "value": 367961514273
+   },
+   {
+    "year": 2018,
+    "value": 403261001959
+   },
+   {
+    "year": 2019,
+    "value": 435432849657
+   }
+  ],
+  "SP.POP.TOTL": [
+   {
+    "year": 2012,
+    "value": 20000000
+   },
+   {
+    "year": 2013,
+    "value": 20506302
+   },
+   {
+    "year": 2014,
+    "value": 21025422
+   },
+   {
+    "year": 2015,
+    "value": 21557683
+   },
+   {
+    "year": 2016,
+    "value": 22103418
+   },
+   {
+    "year": 2017,
+    "value": 22662969
+   },
+   {
+    "year": 2018,
+    "value": 23236685
+   },
+   {
+    "year": 2019,
+    "value": 23824924
+   }
+  ],
+  "EG.ELC.ACCS.ZS": [
+   {
+    "year": 2012,
+    "value": 30.5
+   },
+   {
+    "year": 2013,
+    "value": 34.0
+   },
+   {
+    "year": 2014,
+    "value": 34.3
+   },
+   {
+    "year": 2015,
+    "value": 40.8
+   },
+   {
+    "year": 2016,
+    "value": 46.1
+   },
+   {
+    "year": 2017,
+    "value": 47.3
+   },
+   {
+    "year": 2018,
+    "value": 49.9
+   }
+  ]
+ },
+ "label": "cached",
+ "source": "HREA via Microsoft Planetary Computer (CC-BY-4.0); World Bank WDI",
+ "underlying_label": "historical",
+ "retrieved_at": "2026-12-07T12:00:00Z"
+}

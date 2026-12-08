@@ -1,0 +1,223 @@
+{
+ "country": {
+  "iso3": "TZA",
+  "name": "Tanzania",
+  "hrea_name": "Tanzania",
+  "bbox": [
+   29.3,
+   -11.7,
+   40.4,
+   -1.0
+  ]
+ },
+ "lights": [
+  {
+   "year": 2012,
+   "mean_light": 1.0333,
+   "excess_light": 233.22,
+   "lit_area_km2": 723.6,
+   "valid_pixels": 1075095,
+   "background": 0.9654,
+   "item_id": "HREA_Tanzania_2012_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2013,
+   "mean_light": 1.0328,
+   "excess_light": 231.04,
+   "lit_area_km2": 712.5,
+   "valid_pixels": 991241,
+   "background": 0.9706,
+   "item_id": "HREA_Tanzania_2013_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2014,
+   "mean_light": 1.0378,
+   "excess_light": 251.38,
+   "lit_area_km2": 786.5,
+   "valid_pixels": 1029425,
+   "background": 0.9692,
+   "item_id": "HREA_Tanzania_2014_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2015,
+   "mean_light": 1.0398,
+   "excess_light": 259.27,
+   "lit_area_km2": 808.6,
+   "valid_pixels": 1033730,
+   "background": 0.9702,
+   "item_id": "HREA_Tanzania_2015_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2016,
+   "mean_light": 1.0441,
+   "excess_light": 276.37,
+   "lit_area_km2": 864.7,
+   "valid_pixels": 925868,
+   "background": 0.9692,
+   "item_id": "HREA_Tanzania_2016_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2017,
+   "mean_light": 1.0469,
+   "excess_light": 287.62,
+   "lit_area_km2": 890.1,
+   "valid_pixels": 989837,
+   "background": 0.9641,
+   "item_id": "HREA_Tanzania_2017_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2018,
+   "mean_light": 1.0456,
+   "excess_light": 282.38,
+   "lit_area_km2": 874.5,
+   "valid_pixels": 971754,
+   "background": 0.97,
+   "item_id": "HREA_Tanzania_2018_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2019,
+   "mean_light": 1.0538,
+   "excess_light": 315.11,
+   "lit_area_km2": 979.4,
+   "valid_pixels": 946391,
+   "background": 0.9682,
+   "item_id": "HREA_Tanzania_2019_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  }
+ ],
+ "indicators": {
+  "NY.GDP.MKTP.KD": [
+   {
+    "year": 2012,
+    "value": 99163172469
+   },
+   {
+    "year": 2013,
+    "value": 99866663184
+   },
+   {
+    "year": 2014,
+    "value": 106068952495
+   },
+   {
+    "year": 2015,
+    "value": 106535484074
+   },
+   {
+    "year": 2016,
+    "value": 108682490908
+   },
+   {
+    "year": 2017,
+    "value": 110312863297
+   },
+   {
+    "year": 2018,
+    "value": 115563153116
+   },
+   {
+    "year": 2019,
+    "value": 117198102782
+   }
+  ],
+  "SP.POP.TOTL": [
+   {
+    "year": 2012,
+    "value": 20000000
+   },
+   {
+    "year": 2013,
+    "value": 20506302
+   },
+   {
+    "year": 2014,
+    "value": 21025422
+   },
+   {
+    "year": 2015,
+    "value": 21557683
+   },
+   {
+    "year": 2016,
+    "value": 22103418
+   },
+   {
+    "year": 2017,
+    "value": 22662969
+   },
+   {
+    "year": 2018,
+    "value": 23236685
+   },
+   {
+    "year": 2019,
+    "value": 23824924
+   }
+  ],
+  "EG.ELC.ACCS.ZS": [
+   {
+    "year": 2012,
+    "value": 31.4
+   },
+   {
+    "year": 2013,
+    "value": 32.0
+   },
+   {
+    "year": 2014,
+    "value": 36.9
+   },
+   {
+    "year": 2015,
+    "value": 40.7
+   },
+   {
+    "year": 2016,
+    "value": 45.0
+   },
+   {
+    "year": 2017,
+    "value": 48.3
+   },
+   {
+    "year": 2018,
+    "value": 49.3
+   }
+  ]
+ },
+ "label": "cached",
+ "source": "HREA via Microsoft Planetary Computer (CC-BY-4.0); World Bank WDI",
+ "underlying_label": "historical",
+ "retrieved_at": "2026-12-07T12:00:00Z"
+}

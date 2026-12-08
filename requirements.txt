@@ -1,0 +1,8 @@
+# Direct dependencies, pinned. requirements.lock is the full frozen set.
+# No scipy/pandas on purpose (disk budget); statistics are numpy-only.
+fastapi==0.165.2
+uvicorn==0.56.0
+httpx==0.29.0
+numpy==2.5.5
+rasterio==1.5.2
+certifi==2026.11.20

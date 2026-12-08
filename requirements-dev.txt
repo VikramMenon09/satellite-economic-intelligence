@@ -1,0 +1,4 @@
+# Test-only dependencies. Install with:
+#   uv pip install --python .venv.nosync/bin/python -r requirements-dev.txt
+# (no scipy / pandas on purpose: expected values in tests are hand-computed or plain numpy)
+pytest==9.2.0

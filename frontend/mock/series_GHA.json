@@ -1,0 +1,223 @@
+{
+ "country": {
+  "iso3": "GHA",
+  "name": "Ghana",
+  "hrea_name": "Ghana",
+  "bbox": [
+   -3.3,
+   4.7,
+   1.2,
+   11.2
+  ]
+ },
+ "lights": [
+  {
+   "year": 2012,
+   "mean_light": 1.0176,
+   "excess_light": 170.52,
+   "lit_area_km2": 533.6,
+   "valid_pixels": 949698,
+   "background": 0.9696,
+   "item_id": "HREA_Ghana_2012_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2013,
+   "mean_light": 1.0176,
+   "excess_light": 170.42,
+   "lit_area_km2": 528.0,
+   "valid_pixels": 1051998,
+   "background": 0.9698,
+   "item_id": "HREA_Ghana_2013_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2014,
+   "mean_light": 1.0203,
+   "excess_light": 181.19,
+   "lit_area_km2": 554.0,
+   "valid_pixels": 990469,
+   "background": 0.9678,
+   "item_id": "HREA_Ghana_2014_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2015,
+   "mean_light": 1.0257,
+   "excess_light": 202.75,
+   "lit_area_km2": 625.8,
+   "valid_pixels": 1075307,
+   "background": 0.9694,
+   "item_id": "HREA_Ghana_2015_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2016,
+   "mean_light": 1.0245,
+   "excess_light": 198.0,
+   "lit_area_km2": 615.3,
+   "valid_pixels": 924324,
+   "background": 0.9671,
+   "item_id": "HREA_Ghana_2016_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2017,
+   "mean_light": 1.0282,
+   "excess_light": 212.96,
+   "lit_area_km2": 662.1,
+   "valid_pixels": 1033894,
+   "background": 0.9689,
+   "item_id": "HREA_Ghana_2017_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2018,
+   "mean_light": 1.0329,
+   "excess_light": 231.74,
+   "lit_area_km2": 716.9,
+   "valid_pixels": 1076566,
+   "background": 0.9671,
+   "item_id": "HREA_Ghana_2018_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2019,
+   "mean_light": 1.035,
+   "excess_light": 240.13,
+   "lit_area_km2": 742.9,
+   "valid_pixels": 997452,
+   "background": 0.9718,
+   "item_id": "HREA_Ghana_2019_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  }
+ ],
+ "indicators": {
+  "NY.GDP.MKTP.KD": [
+   {
+    "year": 2012,
+    "value": 93500463008
+   },
+   {
+    "year": 2013,
+    "value": 98852051233
+   },
+   {
+    "year": 2014,
+    "value": 104224060105
+   },
+   {
+    "year": 2015,
+    "value": 111425978274
+   },
+   {
+    "year": 2016,
+    "value": 118026161349
+   },
+   {
+    "year": 2017,
+    "value": 122991054001
+   },
+   {
+    "year": 2018,
+    "value": 134057014961
+   },
+   {
+    "year": 2019,
+    "value": 140975361224
+   }
+  ],
+  "SP.POP.TOTL": [
+   {
+    "year": 2012,
+    "value": 20000000
+   },
+   {
+    "year": 2013,
+    "value": 20506302
+   },
+   {
+    "year": 2014,
+    "value": 21025422
+   },
+   {
+    "year": 2015,
+    "value": 21557683
+   },
+   {
+    "year": 2016,
+    "value": 22103418
+   },
+   {
+    "year": 2017,
+    "value": 22662969
+   },
+   {
+    "year": 2018,
+    "value": 23236685
+   },
+   {
+    "year": 2019,
+    "value": 23824924
+   }
+  ],
+  "EG.ELC.ACCS.ZS": [
+   {
+    "year": 2012,
+    "value": 31.7
+   },
+   {
+    "year": 2013,
+    "value": 32.6
+   },
+   {
+    "year": 2014,
+    "value": 36.8
+   },
+   {
+    "year": 2015,
+    "value": 38.3
+   },
+   {
+    "year": 2016,
+    "value": 44.1
+   },
+   {
+    "year": 2017,
+    "value": 48.4
+   },
+   {
+    "year": 2018,
+    "value": 50.9
+   }
+  ]
+ },
+ "label": "cached",
+ "source": "HREA via Microsoft Planetary Computer (CC-BY-4.0); World Bank WDI",
+ "underlying_label": "historical",
+ "retrieved_at": "2026-12-07T12:00:00Z"
+}

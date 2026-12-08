@@ -1,0 +1,218 @@
+{
+ "region": {
+  "name": "Synthetic sub-region",
+  "iso3": "KEN",
+  "bbox": [
+   36.6,
+   -1.5,
+   37.1,
+   -1.1
+  ],
+  "region_key": "36.6,-1.5,37.1,-1.1"
+ },
+ "lights": [
+  {
+   "year": 2012,
+   "mean_light": 1.0955,
+   "excess_light": 40.91,
+   "lit_area_km2": 90.0,
+   "valid_pixels": 23040,
+   "background": 0.969,
+   "item_id": "HREA_Kenya_2012_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "region_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2013,
+   "mean_light": 1.0972,
+   "excess_light": 42.44,
+   "lit_area_km2": 93.4,
+   "valid_pixels": 23040,
+   "background": 0.969,
+   "item_id": "HREA_Kenya_2013_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "region_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2014,
+   "mean_light": 1.0999,
+   "excess_light": 44.89,
+   "lit_area_km2": 98.7,
+   "valid_pixels": 23040,
+   "background": 0.969,
+   "item_id": "HREA_Kenya_2014_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "region_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2015,
+   "mean_light": 1.1015,
+   "excess_light": 46.33,
+   "lit_area_km2": 101.9,
+   "valid_pixels": 23040,
+   "background": 0.969,
+   "item_id": "HREA_Kenya_2015_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "region_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2017,
+   "mean_light": 1.107,
+   "excess_light": 51.31,
+   "lit_area_km2": 112.9,
+   "valid_pixels": 23040,
+   "background": 0.969,
+   "item_id": "HREA_Kenya_2017_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "region_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2018,
+   "mean_light": 1.1108,
+   "excess_light": 54.74,
+   "lit_area_km2": 120.4,
+   "valid_pixels": 23040,
+   "background": 0.969,
+   "item_id": "HREA_Kenya_2018_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "region_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2019,
+   "mean_light": 1.1121,
+   "excess_light": 55.87,
+   "lit_area_km2": 122.9,
+   "valid_pixels": 23040,
+   "background": 0.969,
+   "item_id": "HREA_Kenya_2019_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "region_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  }
+ ],
+ "indicators": {
+  "NY.GDP.MKTP.KD": [
+   {
+    "year": 2012,
+    "value": 47720213758
+   },
+   {
+    "year": 2013,
+    "value": 48770828769
+   },
+   {
+    "year": 2014,
+    "value": 49711492932
+   },
+   {
+    "year": 2015,
+    "value": 50965984784
+   },
+   {
+    "year": 2016,
+    "value": 51907343681
+   },
+   {
+    "year": 2017,
+    "value": 52615005895
+   },
+   {
+    "year": 2018,
+    "value": 55004563066
+   },
+   {
+    "year": 2019,
+    "value": 55921028229
+   }
+  ],
+  "SP.POP.TOTL": [
+   {
+    "year": 2012,
+    "value": 20000000
+   },
+   {
+    "year": 2013,
+    "value": 20506302
+   },
+   {
+    "year": 2014,
+    "value": 21025422
+   },
+   {
+    "year": 2015,
+    "value": 21557683
+   },
+   {
+    "year": 2016,
+    "value": 22103418
+   },
+   {
+    "year": 2017,
+    "value": 22662969
+   },
+   {
+    "year": 2018,
+    "value": 23236685
+   },
+   {
+    "year": 2019,
+    "value": 23824924
+   }
+  ],
+  "EG.ELC.ACCS.ZS": [
+   {
+    "year": 2012,
+    "value": 30.4
+   },
+   {
+    "year": 2013,
+    "value": 34.9
+   },
+   {
+    "year": 2014,
+    "value": 37.5
+   },
+   {
+    "year": 2015,
+    "value": 39.9
+   },
+   {
+    "year": 2016,
+    "value": 44.6
+   },
+   {
+    "year": 2017,
+    "value": 46.9
+   },
+   {
+    "year": 2018,
+    "value": 49.0
+   }
+  ]
+ },
+ "label": "cached",
+ "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+ "underlying_label": "historical",
+ "retrieved_at": "2026-12-07T12:00:00Z",
+ "note": "Background is the median of this window, not of the whole country.",
+ "complete": false,
+ "missing_years": [
+  2016
+ ],
+ "errors": [
+  "2016: synthetic read timeout"
+ ]
+}

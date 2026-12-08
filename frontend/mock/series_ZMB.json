@@ -1,0 +1,223 @@
+{
+ "country": {
+  "iso3": "ZMB",
+  "name": "Zambia",
+  "hrea_name": "Zambia",
+  "bbox": [
+   22.0,
+   -18.1,
+   33.7,
+   -8.2
+  ]
+ },
+ "lights": [
+  {
+   "year": 2012,
+   "mean_light": 1.0479,
+   "excess_light": 291.67,
+   "lit_area_km2": 904.4,
+   "valid_pixels": 976325,
+   "background": 0.9657,
+   "item_id": "HREA_Zambia_2012_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2013,
+   "mean_light": 1.053,
+   "excess_light": 311.88,
+   "lit_area_km2": 970.7,
+   "valid_pixels": 917950,
+   "background": 0.968,
+   "item_id": "HREA_Zambia_2013_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2014,
+   "mean_light": 1.0548,
+   "excess_light": 319.33,
+   "lit_area_km2": 990.5,
+   "valid_pixels": 946561,
+   "background": 0.9659,
+   "item_id": "HREA_Zambia_2014_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2015,
+   "mean_light": 1.0519,
+   "excess_light": 307.74,
+   "lit_area_km2": 951.8,
+   "valid_pixels": 977903,
+   "background": 0.964,
+   "item_id": "HREA_Zambia_2015_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2016,
+   "mean_light": 1.0604,
+   "excess_light": 341.66,
+   "lit_area_km2": 1065.6,
+   "valid_pixels": 1028643,
+   "background": 0.9717,
+   "item_id": "HREA_Zambia_2016_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2017,
+   "mean_light": 1.0585,
+   "excess_light": 334.0,
+   "lit_area_km2": 1034.5,
+   "valid_pixels": 927861,
+   "background": 0.9644,
+   "item_id": "HREA_Zambia_2017_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2018,
+   "mean_light": 1.066,
+   "excess_light": 364.09,
+   "lit_area_km2": 1120.9,
+   "valid_pixels": 1065281,
+   "background": 0.9643,
+   "item_id": "HREA_Zambia_2018_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  },
+  {
+   "year": 2019,
+   "mean_light": 1.0627,
+   "excess_light": 350.71,
+   "lit_area_km2": 1087.4,
+   "valid_pixels": 926618,
+   "background": 0.9685,
+   "item_id": "HREA_Zambia_2019_v1",
+   "retrieved_at": "2026-12-07T12:00:00Z",
+   "background_method": "full_median",
+   "lit_threshold": 0.05,
+   "stale": false
+  }
+ ],
+ "indicators": {
+  "NY.GDP.MKTP.KD": [
+   {
+    "year": 2012,
+    "value": 190172708429
+   },
+   {
+    "year": 2013,
+    "value": 198938468889
+   },
+   {
+    "year": 2014,
+    "value": 208170433280
+   },
+   {
+    "year": 2015,
+    "value": 217157861952
+   },
+   {
+    "year": 2016,
+    "value": 232383807244
+   },
+   {
+    "year": 2017,
+    "value": 240040417258
+   },
+   {
+    "year": 2018,
+    "value": 252438197187
+   },
+   {
+    "year": 2019,
+    "value": 267225649488
+   }
+  ],
+  "SP.POP.TOTL": [
+   {
+    "year": 2012,
+    "value": 20000000
+   },
+   {
+    "year": 2013,
+    "value": 20506302
+   },
+   {
+    "year": 2014,
+    "value": 21025422
+   },
+   {
+    "year": 2015,
+    "value": 21557683
+   },
+   {
+    "year": 2016,
+    "value": 22103418
+   },
+   {
+    "year": 2017,
+    "value": 22662969
+   },
+   {
+    "year": 2018,
+    "value": 23236685
+   },
+   {
+    "year": 2019,
+    "value": 23824924
+   }
+  ],
+  "EG.ELC.ACCS.ZS": [
+   {
+    "year": 2012,
+    "value": 30.4
+   },
+   {
+    "year": 2013,
+    "value": 33.7
+   },
+   {
+    "year": 2014,
+    "value": 37.0
+   },
+   {
+    "year": 2015,
+    "value": 43.1
+   },
+   {
+    "year": 2016,
+    "value": 45.1
+   },
+   {
+    "year": 2017,
+    "value": 47.3
+   },
+   {
+    "year": 2018,
+    "value": 50.4
+   }
+  ]
+ },
+ "label": "cached",
+ "source": "HREA via Microsoft Planetary Computer (CC-BY-4.0); World Bank WDI",
+ "underlying_label": "historical",
+ "retrieved_at": "2026-12-07T12:00:00Z"
+}

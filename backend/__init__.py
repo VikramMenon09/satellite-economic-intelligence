@@ -1,0 +1,1 @@
+"""Satellite Economic Intelligence backend."""

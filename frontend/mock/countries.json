@@ -1,0 +1,510 @@
+[
+ {
+  "iso3": "KEN",
+  "name": "Kenya",
+  "hrea_name": "Kenya",
+  "bbox": [
+   33.9,
+   -4.7,
+   41.9,
+   5.0
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "TZA",
+  "name": "Tanzania",
+  "hrea_name": "Tanzania",
+  "bbox": [
+   29.3,
+   -11.7,
+   40.4,
+   -1.0
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "UGA",
+  "name": "Uganda",
+  "hrea_name": "Uganda",
+  "bbox": [
+   29.6,
+   -1.5,
+   35.0,
+   4.2
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "RWA",
+  "name": "Rwanda",
+  "hrea_name": "Rwanda",
+  "bbox": [
+   28.8,
+   -2.9,
+   30.9,
+   -1.0
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "ETH",
+  "name": "Ethiopia",
+  "hrea_name": "Ethiopia",
+  "bbox": [
+   33.0,
+   3.4,
+   48.0,
+   14.9
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "GHA",
+  "name": "Ghana",
+  "hrea_name": "Ghana",
+  "bbox": [
+   -3.3,
+   4.7,
+   1.2,
+   11.2
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "NGA",
+  "name": "Nigeria",
+  "hrea_name": "Nigeria",
+  "bbox": [
+   2.7,
+   4.3,
+   14.7,
+   13.9
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "SEN",
+  "name": "Senegal",
+  "hrea_name": "Senegal",
+  "bbox": [
+   -17.6,
+   12.3,
+   -11.4,
+   16.7
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "ZMB",
+  "name": "Zambia",
+  "hrea_name": "Zambia",
+  "bbox": [
+   22.0,
+   -18.1,
+   33.7,
+   -8.2
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "BGD",
+  "name": "Bangladesh",
+  "hrea_name": "Bangladesh",
+  "bbox": [
+   88.0,
+   20.6,
+   92.7,
+   26.6
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "NPL",
+  "name": "Nepal",
+  "hrea_name": "Nepal",
+  "bbox": [
+   80.0,
+   26.3,
+   88.2,
+   30.4
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "VNM",
+  "name": "Vietnam",
+  "hrea_name": "Vietnam",
+  "bbox": [
+   102.1,
+   8.4,
+   109.5,
+   23.4
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "ZAF",
+  "name": "South Africa",
+  "hrea_name": "South_Africa",
+  "bbox": [
+   16.5,
+   -34.9,
+   32.9,
+   -22.1
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "IND",
+  "name": "India",
+  "hrea_name": "India",
+  "bbox": [
+   68.1,
+   6.7,
+   97.4,
+   35.5
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "BRA",
+  "name": "Brazil",
+  "hrea_name": "Brazil",
+  "bbox": [
+   -73.9,
+   -33.8,
+   -34.8,
+   5.3
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ },
+ {
+  "iso3": "BFA",
+  "name": "Burkina Faso",
+  "hrea_name": "Burkina_Faso",
+  "bbox": [
+   -5.5,
+   9.4,
+   2.4,
+   15.1
+  ],
+  "years_available": [
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019
+  ],
+  "years_ingested": [],
+  "label": "cached",
+  "source": "HREA nighttime lights (light-composite), Microsoft Planetary Computer, CC-BY-4.0",
+  "retrieved_at": "2026-12-07T12:00:00Z"
+ }
+]
